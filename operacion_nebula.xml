@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<informe>
+<caso>
+    <nombre>Operación Nebula</nombre>
+    <fecha>12 Febrero 2026</fecha>
+    <unidad>Delitos Tecnológicos Policia Nacional</unidad>
+    <estado>Abierta</estado>
+    <empresa_denunciante>
+        <nombre>BlueMart Logistics S.L.</nombre>
+        <cif>B-47299110</cif>
+        <ciudad>Madrid</ciudad>
+    </empresa_denunciante>
+    <equipo_investigador>
+        <agentes></agentes>
+    </equipo_investigador>
+    <cronologia>
+    </cronologia>
+
+    <evidencias></evidencias>
+    <objetos_intervenidos>
+
+    </objetos_intervenidos>
+    <sospechoso></sospechoso>
+    <documento></documento>
+    <recomendaciones></recomendaciones>
+
+
+
+
+
+
+</caso>
+
+
+
+</informe>
